@@ -37,7 +37,6 @@
   Mikrodenetleyiciler (ESP32, Arduino) ve dijital mantık devreleri üzerine sensör, ekran ve aktüatör entegrasyonlu donanım projeleri.
   `C/C++` `ESP32` `Arduino` `Digital Logic`
 
-*(Not: GitHub üzerinde açık kaynak olarak sergilemek istediğin diğer repoları tamamladıkça buraya ekleyebiliriz.)*
 
 ---
 
