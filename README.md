@@ -1,16 +1,13 @@
-<h1 align="center">Merhaba, ben Halil Uysal 👋</h1>
+<h1 align="center">Halil Uysal</h1>
 <p align="center">
-  <b>Yazılım Mühendisliği Öğrencisi | Full-Stack Geliştirici | Siber Güvenlik & DevSecOps Meraklısı</b>
+  <b>Yazılım Mühendisliği 3. Sınıf Öğrencisi | Siber Güvenlik (Offensive & AppSec) | Backend & Sistem Mimarisi</b>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Yaz%C4%B1l%C4%B1m+M%C3%BChendisli%C4%9Fi+2.+S%C4%B1n%C4%B1f+%C3%96%C4%9Frencisi;Siber+Vatan+%C3%96%C4%9Frencisi;Spring+Boot+%26+Next.js+Geli%C5%9Ftiricisi;Yaz+Staj%C4%B1+F%C4%B1rsatlar%C4%B1na+A%C3%A7%C4%B1%C4%9F%C4%B1m+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=620&lines=3rd+Year+Software+Engineering+Student;CCNA+Certified+%7C+Siber+Vatan+Alumni;Offensive+Security+%26+AppSec+Enthusiast;Building+Multi-Tenant+SaaS+Architectures" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/halil-uysal-64a383356">
-    <img src="https://img.shields.io/badge/Staj_Durumu-Yaz_Stajına_Açık-00C853?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Internship" />
-  </a>
   <a href="mailto:scannerhalil@gmail.com">
     <img src="https://img.shields.io/badge/Email-scannerhalil@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -21,60 +18,69 @@
 
 ---
 
-### 👨‍💻 Hakkımda
+### Hakkımda
 
-- 🎓 **Eğitim:** Burdur Mehmet Akif Ersoy Üniversitesi — Yazılım Mühendisliği (2. Sınıf)
-- 🛡️ **Siber Güvenlik:** **Siber Vatan** programı kapsamında ağ güvenliği, zafiyet analizi ve güvenli yazılım geliştirme süreçleri üzerine eğitim alıyorum.
-- 💻 **Geliştirme Odağı:** **Spring Boot** ve **Next.js** mimarileriyle ölçeklenebilir full-stack uygulamalar, **Python** ve **Node.js** ile otomasyon çözümleri geliştiriyorum.
-- 🎯 **Kariyer Hedefi:** Yazılım geliştirme yaşam döngüsüne (SDLC) güvenlik pratiklerini entegre ederek **DevSecOps** ve **Backend/Full-Stack** alanlarında katma değer üreten projelerde yer almak.
-
----
-
-### 🚀 Öne Çıkan Projelerim
-
-| Proje | Açıklama & Çözülen Problem | Kullanılan Teknolojiler |
-| :--- | :--- | :--- |
-| **🏫 Dershane Yönetim Sistemi** | Öğrenci takibi, yoklama, sınav analizi ve veli bilgilendirme süreçlerini dijitalleştiren rol tabanlı (RBAC) yönetim platformu. | `Spring Boot` `Next.js` `REST API` |
-| **🤖 Social Media Automation** | Google Gemini API entegrasyonu ile senaryo üretimi ve otomatik video içerik kurgusu gerçekleştiren otomasyon botu. | `Python` `Gemini API` `Automation` |
-| **🧹 Telegram Group Cleaner** | Yüksek trafikli Telegram topluluklarında spam tespiti ve otomatik moderasyon sağlayan asenkron yönetim aracı. | `Python` `Telethon` `AsyncIO` |
-| **🏢 Kurumsal & Eğitim Web Çözümleri** | Eğitim kurumları ve işletmeler için SEO uyumlu, yüksek performanslı web arayüzleri ve yönetim panelleri. | `Node.js` `EJS` `MongoDB` `Next.js` |
-
-*(İpucu: Yukarıdaki proje isimlerine kendi GitHub repo linklerini `[🏫 Dershane Yönetim Sistemi](repo-linki)` şeklinde ekleyebilirsin.)*
+- **Eğitim & Sertifikasyon:** Burdur Mehmet Akif Ersoy Üniversitesi Yazılım Mühendisliği **3. sınıf** öğrencisiyim. **CCNA (Cisco Certified Network Associate)** sertifikasına sahibim ve **Siber Vatan** programı kapsamında siber güvenlik eğitimleri aldım.
+- **Siber Güvenlik Odağı:** Ağ güvenliği, paket analizi, kablosuz ağ güvenliği ve web uygulama güvenliği (SQLi, zafiyet analizi, penetration testing) üzerine lab ortamlarında pratik yapıyorum.
+- **Yazılım & Mimari:** Çok kiracılı (multi-tenant) SaaS sistemleri, rol tabanlı erişim kontrolü (RBAC), REST API mimarileri ve otomasyon araçları geliştiriyorum.
+- **Hedef:** Uzun dönem staj ve junior rollerde **Siber Güvenlik (Pentest / AppSec / Network Security)** veya **Güvenli Backend Geliştirme** ekiplerinde yer almak.
 
 ---
 
-### 🛠️ Teknoloji Yığını & Araçlar
+### Öne Çıkan Projeler
 
-**Backend & Veritabanı**
+- **Loremdys (Multi-Tenant SaaS Platformu)**
+  Eğitim kurumları için geliştirdiğim; yönetici, öğretmen, öğrenci ve veli portallarını barındıran kapsamlı yönetim sistemi. Çok kiracılı veri izolasyonu, rol tabanlı yetkilendirme, ödeme takibi ve dinamik şablon üretimi modüllerini içerir.
+  `TypeScript` `Fastify` `PostgreSQL` `Drizzle ORM` `Next.js`
+
+- **Social Media Content Automation**
+  Google Gemini API kullanarak metin üretimi ve otomatik video kurgu süreçlerini uçtan uca otonom hale getiren içerik üretim motoru.
+  `Python` `Gemini API` `Automation`
+
+- **Telegram Group Cleaner**
+  Büyük topluluklarda spam tespiti ve otomatik moderasyon kurallarını asenkron olarak çalıştıran yönetim botu.
+  `Python` `Telethon` `AsyncIO`
+
+- **Kurumsal Web & CMS Çözümleri**
+  İnşaat ve eğitim sektöründeki işletmeler için özel içerik yönetim altyapısına sahip performans odaklı web platformları (örn. *zcbinsaat.com*).
+  `TypeScript` `Sanity CMS` `Vercel` `Cloudflare`
+
+---
+
+### Teknoloji Yığını & Araçlar
+
+**Siber Güvenlik & Ağ**
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco_Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+</p>
+
+**Backend, Veritabanı & Sistem**
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 </p>
 
-**Frontend**
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-</p>
-
-**Siber Güvenlik & Geliştirme Araçları**
+**Altyapı & Araçlar**
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 </p>
 
 ---
 
-### 📈 GitHub İstatistikleri
+### GitHub İstatistikleri
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Halil-Dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
