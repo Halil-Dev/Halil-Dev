@@ -29,6 +29,10 @@
 
 ### Öne Çıkan Çalışmalar
 
+- **[ESP32 Smart IoT Notification & Display Hub](https://github.com/Halil-Dev/esp32-iot-notification-hub)**
+  SSD1306 OLED ekran, servo motor, buzzer ve 8 kanallı LED dizisi barındıran; çoklu Wi-Fi failover, NTP zaman senkronizasyonu ve HTTPS webhook bildirim tetikleyicisi içeren gömülü sistem projesi.
+  `C++` `ESP32` `I2C / PWM` `HTTPS Client` `NTP`
+
 - **Kurumsal Web & CMS Çözümleri**
   İnşaat ve farklı sektörlerdeki işletmeler için özel içerik yönetim altyapısına sahip, yüksek performanslı web platformları (örn. *zcbinsaat.com*).
   `TypeScript` `Sanity CMS` `Vercel` `Cloudflare`
@@ -36,7 +40,6 @@
 - **Gömülü Sistemler & Donanım Prototipleme**
   Mikrodenetleyiciler (ESP32, Arduino) ve dijital mantık devreleri üzerine sensör, ekran ve aktüatör entegrasyonlu donanım projeleri.
   `C/C++` `ESP32` `Arduino` `Digital Logic`
-
 
 ---
 
@@ -50,7 +53,7 @@
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
 </p>
 
-**Backend & Veritabanı**
+**Backend, Veritabanı & Gömülü Sistemler**
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
@@ -58,6 +61,8 @@
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
 </p>
 
 **Altyapı & Araçlar**
