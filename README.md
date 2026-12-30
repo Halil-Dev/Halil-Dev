@@ -79,10 +79,13 @@
 ### GitHub İstatistikleri
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Halil-Dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Halil-Dev&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Halil-Dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Halil-Dev&label=Profil+G%C3%B6r%C3%BCnt%C3%BClenme&style=flat-square&color=00FF41" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Halil-Dev&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Halil-Dev&label=Profil+G%C3%B6r%C3%BCnt%C3%BClenme&style=flat-square&color=00FF41" alt="Profil Görüntülenme" />
 </p>
